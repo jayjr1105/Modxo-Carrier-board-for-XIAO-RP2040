@@ -12,5 +12,6 @@ Entire parts list is as follows
 2. 0603 100 ohm Resistor Network (4x or 8 contacts)
 3. SOD-323 silicone diode (1N4148WS most common)
 4. RP2040 from XIAO (Seed Studio)
+5. 2x6 female pin header
 
 Pictures placeholder
