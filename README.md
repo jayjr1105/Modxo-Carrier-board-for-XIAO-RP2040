@@ -6,7 +6,7 @@ Follow original Modxo notes for flashing firmware but the file you want to use i
 https://github.com/Team-Resurgent/Modxo
 
 Assembly and installation:
-Assembly was meant to be simple and straight forward.  I removed all components that were unnecessary to booting a custom BIOS.  This is bare bones what you need to get PrometheOS running.
+Assembly was meant to be simple and straight forward.  I removed all components that were unnecessary for booting a custom BIOS or pre-boot environment.  This is bare bones what you need to get PrometheOS running.
 Entire parts list is as follows
 1. This Carrier PCB
 2. 0603 100 ohm Resistor Network (4x or 8 contacts)
