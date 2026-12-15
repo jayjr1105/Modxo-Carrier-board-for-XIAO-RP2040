@@ -1,8 +1,9 @@
 Modxo carrier board for use with the XIAO RP2040 board
-<img width="1649" height="1131" alt="2026-12-14_13-28" src="https://github.com/user-attachments/assets/9bf343d0-bd8d-4c2c-be2f-6c231c92b112" />
-<img width="1650" height="1132" alt="2026-12-14_13-29" src="https://github.com/user-attachments/assets/0d8cb890-cca5-41eb-90c1-db675e5815e7" />
+<img width="1628" height="1114" alt="2026-12-15_10-48" src="https://github.com/user-attachments/assets/b87339a9-a340-49a4-a13d-4ce6ad2522d3" />
+<img width="1629" height="1111" alt="2026-12-15_10-49" src="https://github.com/user-attachments/assets/638c26db-27b7-4ec3-a210-534bba22451b" />
 
-Follow original Modxo notes for flashing firmware but the file you want to use is "XIAO-RP2040 Prometheos V1.x.x.uf2"
+
+Follow original Modxo notes for flashing firmware but the file you want should go something like this "XIAO-RP2040 Prometheos V1.x.x.uf2"
 https://github.com/Team-Resurgent/Modxo
 
 Assembly and installation:
