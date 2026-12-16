@@ -15,4 +15,14 @@ Entire parts list is as follows
 4. RP2040 from XIAO (Seeed Studio)
 5. 2x6 female pin header
 
+Submit Gerber file (zip) to your favorite PCB fab with following settings (I use JLC)
+-2 Layer
+-1.2 or 1.6mm thickness
+-FR4 Material
+-HASL or OSP surface finish
+-1 oz copper
+-Tented VIA
+
+**Changing or upgrading any of those settings may raise the PCB cost significantly
+
 Pictures placeholder
