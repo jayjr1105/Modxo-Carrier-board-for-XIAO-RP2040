@@ -1,8 +1,8 @@
 Modxo carrier board for use with the [Seeed XIAO RP2040](https://www.seeedstudio.com/XIAO-RP2040-v1-0-p-5026.html) board (avoid the RP2040 plus and RP2350 boards as they are untested)
 
-<img width="1092" height="747" alt="2026-12-16_21-03" src="https://github.com/user-attachments/assets/d09df099-29b5-4a8d-a9d8-c48c45613f84" />
-<img width="1093" height="751" alt="2026-12-17_08-48" src="https://github.com/user-attachments/assets/e04a8e1d-07ee-4ef1-9d00-64e23392c5ee" />
-<img width="1094" height="749" alt="2026-12-16_21-04" src="https://github.com/user-attachments/assets/bb2f234a-0a8a-492b-89e7-d5cc996daf8d" />
+<img width="1627" height="1113" alt="2026-12-18_09-46" src="https://github.com/user-attachments/assets/e169ac88-bd85-4049-9464-9e8ea88fbdcb" />
+<img width="1626" height="1113" alt="2026-12-18_09-44" src="https://github.com/user-attachments/assets/a85d3ba3-c83f-40a9-852f-ab9c5d4885df" />
+<img width="1627" height="1113" alt="2026-12-18_09-45" src="https://github.com/user-attachments/assets/702a150a-f786-4bb7-afe9-e2f0207a8535" />
 
 
 Follow original Modxo notes for flashing firmware but the file you want should go something like this "XIAO-RP2040 Prometheos V1.x.x.uf2" (download from [Pandora](https://github.com/Team-Resurgent/Pandora) or [here](https://digiex.net/threads/prometheos-1-6-0-download-open-source-modchip-os-for-the-original-xbox.19144/))
