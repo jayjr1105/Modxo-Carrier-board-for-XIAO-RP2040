@@ -16,7 +16,7 @@ Assembly was meant to be simple and straight forward.  I removed all components 
 Entire parts list is as follows
 1. This Carrier PCB
 2. 0603 100 ohm Resistor Network (4 resistors in the package)
-3. SOD-323 silicone diode (1N4148WS most common)
+3. SOD-323 silicon diode (1N4148WS most common)
 4. RP2040 from XIAO (Seeed Studio)
 5. 2x6 female pin header
 
