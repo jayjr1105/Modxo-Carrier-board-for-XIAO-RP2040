@@ -36,4 +36,7 @@ Submit Gerber file (zip) to your favorite PCB fab with following settings (I use
 
 For help or questions come to the [XBOX-SCENE discord](https://discord.gg/B7nzjf7P64)
 
-Assembled pictures placeholder
+<img width="901" height="765" alt="image" src="https://github.com/user-attachments/assets/6245eb2d-1f79-42ff-93d3-4173a8ae6726" />
+<img width="1323" height="962" alt="image" src="https://github.com/user-attachments/assets/dcf13788-126a-44ef-bc52-314223c64b75" />
+
+
